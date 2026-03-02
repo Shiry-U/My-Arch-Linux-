@@ -1,0 +1,28 @@
+{
+"height": 35, "spacing": 10,
+
+"modules-left": ["memory","tray"],
+
+"modules-center": ["hyprland/workspaces","clock"],
+
+"modules-right": ["network","idle_inhibitor","pulseaudio","custom/power","custom/swaync"], 
+
+"custom/swaync": {"format": "󰂜", "on-click": "swaync-client -t", "on-click-right": "swaync-client -d", "tooltip": false},
+    
+"hyprland/workspaces": {"format": "{name}"},
+
+"idle_inhibitor": {"format": "{icon}","format-icons": {"activated": "","deactivated": ""}},
+
+"tray": {"icon-size": 21,"spacing": 10,"icons": {"blueman": "bluetooth", "TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png"}},
+
+"clock": {"tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>","format":"{:%H:%M:%S}","interval": 1,"timezone": "America/Sao_Paulo"},
+
+"memory": {"format": "{used}/{total} RAM","interval": 1},
+  
+"network": {"format-ethernet": "{ifname}/{cidr} ","tooltip-format": "{ifname} via {gwaddr} ","format-linked": "{ifname}: (No IP) ","format-disconnected": "Disconnected ⚠","format-alt": "{ifname}: {ipaddr}/{cidr}"},
+
+"pulseaudio": {"format": "{volume}% 󰕾   {format_source}","format-muted": " {format_source}","format-source": "{volume}% ","format-source-muted": "","default": ["", "", ""], "on-click": "pavucontrol"},
+
+"custom/media": {"format": "{icon} {text}", "return-type": "json","max-length": 40,"format-icons": {"spotify": "", "default": "🎜"},"escape": true, "exec": "$HOME/.config/waybar/mediaplayer.py"}}
+}
+

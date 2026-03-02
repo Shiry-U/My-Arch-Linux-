@@ -1,0 +1,29 @@
+{"height": 30, "spacing": 4,
+
+"modules-left": ["hyprland/workspaces","sway/mode","sway/scratchpad","custom/media","cpu","temperature","memory","tray"],
+
+"modules-center": ["sway/window","clock"],
+
+"modules-right": ["idle_inhibitor","pulseaudio","network","power-profiles-daemon","backlight","keyboard-state","sway/language","custom/power"],
+    
+"hyprland/workspaces": {"format": "{name} {icon}", "format-icons":{"default": "", "focused": "󰪥"}},
+
+"idle_inhibitor": {"format": "{icon}","format-icons": {"activated": "","deactivated": ""}},
+
+"tray": {"icon-size": 21,"spacing": 10,"icons": {"blueman": "bluetooth", "TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png"}},
+
+"clock": {"tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>","format":"{:%H:%M:%S}","interval": 1},
+
+"cpu": {"format": "CPU:{usage}%"},
+
+"memory": {"format": "{used}/{total} RAM","interval": 1},
+
+"power-profiles-daemon": {"format": "{icon}","tooltip-format": "Power profile: {profile}\nDriver: {driver}","tooltip": true,"format-icons": {"default": "","performance": "","balanced": "","power-saver": ""},
+  
+"network": {"format-ethernet": "{ifname}/{cidr} ","tooltip-format": "{ifname} via {gwaddr} ","format-linked": "{ifname}: (No IP) ","format-disconnected": "Disconnected ⚠","format-alt": "{ifname}: {ipaddr}/{cidr}"},
+
+"pulseaudio": {"format": "{volume}% {icon} {format_source}","format-muted": " {format_source}","format-source": "{volume}% ","format-source-muted": "","default": ["", "", ""], "on-click": "pavucontrol"},
+
+"custom/media": {"format": "{icon} {text}", "return-type": "json","max-length": 40,"format-icons": {"spotify": "", "default": "🎜"},"escape": true, "exec": "$HOME/.config/waybar/mediaplayer.py"}}
+}
+

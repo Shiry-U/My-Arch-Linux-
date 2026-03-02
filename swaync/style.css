@@ -1,0 +1,13 @@
+.control-center {background: #679BBC; opacity: 0.89; border-radius: 16px; border: 1px solid #89b4fa;}
+
+.notification {background: #1e1e2e; border-radius: 12px; margin: 6px; padding: 12px; transition: all 0.2s ease;}
+
+.notification:hover {background: #313244;}
+
+.notification-title {font-weight: bold; font-size: 15px;}
+
+.notification-body {font-size: 13px; color: #bac2de;}
+
+button {background: #89b4fa; border-radius: 8px;}
+
+button:hover {background: #74c7ec;}

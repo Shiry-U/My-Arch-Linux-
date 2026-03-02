@@ -1,0 +1,29 @@
+{
+"positionX": "right",
+"positionY": "top",
+
+"layer": "overlay",
+
+"notification-window-width": 500,
+"notification-window-height": -1,
+"notification-grouping": true,
+
+"control-center-width": 550,
+"control-center-height": 900,
+"fit-to-screen": false,
+
+"timeout": 5,
+"timeout-critical": 0,
+
+"transition-time": 200,
+
+"text-empty": "So quiet...",
+
+"widgets": ["title","dnd","mpris","volume","buttons-grid","notifications"],
+
+"widget-config":
+{"title": {"text": "Notifications:"},
+"mpris": {"autohide": true},
+"volume": {"show-per-app": true, "expand-per-app": true},
+"buttons-grid": {"buttons-per-row": 2,"actions": [{"label": "Firefox", "command": "firefox"},{"label": "Terminal", "command": "foot"}]}}
+}

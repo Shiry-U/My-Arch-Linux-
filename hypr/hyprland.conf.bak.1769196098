@@ -1,0 +1,17 @@
+# ==============================
+# Hyprland - main config (hub)
+# ==============================
+
+source = ~/.config/hypr/conf/00-env.conf
+source = ~/.config/hypr/conf/10-monitors.conf
+source = ~/.config/hypr/conf/20-input.conf
+source = ~/.config/hypr/conf/30-general.conf
+source = ~/.config/hypr/conf/40-looks.conf
+source = ~/.config/hypr/conf/50-rules.conf
+source = ~/.config/hypr/conf/60-binds.conf
+source = ~/.config/hypr/conf/70-autostart.conf
+
+debug {
+  disable_logs = false
+}
+
