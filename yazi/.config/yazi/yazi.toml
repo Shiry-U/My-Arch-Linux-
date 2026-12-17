@@ -1,0 +1,12 @@
+[plugin]
+prepend_fetchers = [
+  { id = "git", name = "*", run = "git" },
+  { id = "git", name = "*/", run = "git" },
+]
+
+prepend_previewers = [
+  # Pré-visualização de arquivos compactados (ouch)
+  { mime = "application/{*zip,tar,bzip2,7z*,rar,xz,zstd,java-archive}", run = "ouch" },
+  # Metadados de mídia (mediainfo)
+  { mime = "{audio,video,image}/*", run = "mediainfo" },
+]

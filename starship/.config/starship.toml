@@ -1,0 +1,25 @@
+# Define a ordem exata dos elementos na linha
+format = "$hostname$directory$git_branch$git_status$character"
+
+# Adiciona uma linha em branco antes do prompt para respiro visual
+add_newline = true
+
+[hostname]
+ssh_only = false
+format = "[$hostname](bold purple) "
+
+[directory]
+truncation_length = 3
+truncation_symbol = "…/"
+format = "[$path](bold blue) "
+
+[git_branch]
+symbol = " "
+format = "[$symbol$branch](bold yellow) "
+
+[git_status]
+format = "([$all_status$ahead_behind](bold red) )"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"

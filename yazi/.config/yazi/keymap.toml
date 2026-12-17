@@ -1,0 +1,4 @@
+[[mgr.prepend_keymap]]
+on   = "l"
+run  = "plugin smart-enter"
+desc = "Entrar na pasta ou abrir o arquivo"
